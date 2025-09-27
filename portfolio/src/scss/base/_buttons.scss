@@ -1,0 +1,17 @@
+.button {
+  padding: 18px 103px;
+  font-size: inherit;
+  text-transform: uppercase;
+  color: $c-light;
+  background-color: $c-dark;
+  cursor: pointer;
+  border-style: none;
+  @extend %transition;
+
+  @media (hover: hover) {
+    &:hover {
+      color: $c-dark;
+      background-color: $c-accent;
+    }
+  }
+}

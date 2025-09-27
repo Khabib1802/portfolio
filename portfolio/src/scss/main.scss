@@ -1,2 +1,14 @@
-@use "base/base";
-@use "abstracts/variables";
+// @use "abstracts/variables";
+
+// @use "base/fonts";
+// @use "base/base";
+// @use "base/buttons";
+
+// @use "layouts/container";
+// @use "layouts/sections";
+// @use "layouts/header";
+
+@import "../../node_modules/modern-normalize/modern-normalize.css";
+@import "abstracts/variables", "abstracts/placeholders";
+@import "base/fonts", "base/base", "base/buttons";
+@import "layouts/container", "layouts/sections", "layouts/header";

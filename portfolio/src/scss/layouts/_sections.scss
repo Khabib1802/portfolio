@@ -1,0 +1,8 @@
+.section {
+  padding-block: 60px;
+
+  &--dark {
+    background-color: $c-dark;
+    color: $c-light;
+  }
+}

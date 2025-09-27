@@ -1,0 +1,16 @@
+.header {
+  &__row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  &__nav {
+  }
+
+  &__nav-list {
+    display: flex;
+    gap: $gap-column;
+    text-transform: uppercase;
+  }
+}
