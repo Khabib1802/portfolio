@@ -9,6 +9,7 @@
 // @use "layouts/header";
 
 @import "base/normalize";
-@import "abstracts/variables", "abstracts/placeholders";
+@import "abstracts/variables", "abstracts/placeholders", "abstracts/mixins";
 @import "base/fonts", "base/base", "base/buttons";
 @import "layouts/container", "layouts/sections", "layouts/header";
+@import "components/hero", "components/slider";

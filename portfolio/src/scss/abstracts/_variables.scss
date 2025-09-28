@@ -8,11 +8,14 @@ $ff-main: Mulish;
 $ff-heading: Oswald;
 
 // Container, layout
-$container-width: 1400px;
+$container-width: 1440px;
 
 $gap-column: 40px;
+$gap-column-small: 20px;
+
 $gap-slider: 20px;
 
+$bp-hero: 1250px;
 $bp-desktop: 1024px;
 $bp-tablet: 768px;
 $bp-mobile: 480px;
@@ -20,3 +23,13 @@ $bp-mobile: 480px;
 // Margins, paddings
 $pad-section: 60px;
 $pad-card: 24px;
+$pad-container: 20px;
+
+$marg-block: 40px;
+
+// Slider paddings
+$pad-slider-0-280: 0 280px;
+$pad-slider-0-120: 0 120px;
+$pad-slider-120-0: 120px 0;
+$pad-slider-120-160: 120px 160px;
+$pad-slider-217-217: 217px 217px;

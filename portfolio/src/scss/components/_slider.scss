@@ -1,0 +1,31 @@
+.slider-container {
+  max-width: 1440px;
+  margin-inline: auto;
+}
+
+.slider {
+  display: flex;
+  justify-content: center;
+  column-gap: 20px;
+  overflow: hidden;
+}
+
+.pad-slider-0-120 {
+  padding-block: $pad-slider-0-120;
+}
+
+.pad-slider-0-280 {
+  padding-block: $pad-slider-0-280;
+}
+
+.pad-slider-120-0 {
+  padding-block: $pad-slider-120-0;
+}
+
+.pad-slider-120-160 {
+  padding-block: $pad-slider-120-160;
+}
+
+.pad-slider-217-217 {
+  padding-block: $pad-slider-217-217;
+}

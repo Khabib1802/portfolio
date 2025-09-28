@@ -1,0 +1,64 @@
+.hero-content {
+  margin-block: 100px 160px;
+  max-width: 740px;
+}
+
+.hero-bio {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  max-width: 280px;
+
+  & p {
+    padding-left: 60px;
+    text-align: right;
+
+    @media (max-width: $bp-hero) {
+      padding-left: 0;
+    }
+  }
+}
+
+.statistics {
+  display: flex;
+  column-gap: 60px;
+  &__item {
+  }
+
+  &__count {
+    @include font(3rem, 1.125em, 300);
+    font-family: Oswald, sans-serif;
+  }
+
+  &__label {
+    padding-left: 27px;
+  }
+}
+
+.scroll-down {
+  display: flex;
+  align-items: center;
+  column-gap: 8px;
+}
+
+.side-column {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  column-gap: 12px;
+  writing-mode: sideways-lr;
+
+  &__line {
+    position: relative;
+    flex-grow: 1;
+    &::before {
+      content: "";
+      position: absolute;
+      left: 50%;
+      inset-inline: 0;
+      display: block;
+      width: 1px;
+      background-color: $c-light;
+    }
+  }
+}

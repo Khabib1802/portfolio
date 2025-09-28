@@ -5,4 +5,34 @@
     background-color: $c-dark;
     color: $c-light;
   }
+
+  &__row {
+    display: flex;
+    justify-content: space-between;
+    column-gap: $gap-column;
+    @media (max-width: $bp-hero) {
+      column-gap: $gap-column-small;
+    }
+  }
+
+  &__column {
+    &--row-3 {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      row-gap: $marg-block;
+    }
+
+    &--centered {
+      align-content: center;
+
+      @media (max-width: $bp-hero) {
+        display: none;
+      }
+    }
+  }
+
+  &__text {
+    margin-bottom: $marg-block;
+  }
 }

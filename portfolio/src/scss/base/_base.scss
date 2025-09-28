@@ -1,42 +1,55 @@
 body {
-  font-family: Mulish, sans-serif;
+  font-family: $ff-main;
   font-size: 1rem;
 }
 
-h1 {
-  font-family: Oswald;
-  font-size: 7.25rem;
-  font-weight: 300;
-  line-height: 1.14em;
+h1,
+h2,
+h3 {
+  font-family: $ff-heading;
   text-transform: uppercase;
+}
+
+h1 {
+  @include font(7.25rem, 1.14em, 300);
+  margin-block: $marg-block;
+
+  font-size: clamp(68px, calc(68px + (48 * (100vw - 768px) / 672)), 116px);
+
+  @media (max-width: 768px) {
+    font-size: clamp(56px, calc(56px + (12 * (100vw - 380px) / 388)), 68px);
+  }
 }
 
 h2 {
-  font-family: Oswald;
-  font-size: 2rem;
-  font-weight: 400;
-  line-height: 1.25em;
-  text-transform: uppercase;
+  margin-block: 0 12px;
+  @include font(2rem, 1.25em);
 }
 
 h3 {
-  font-family: Oswald;
-  font-size: 1.25rem;
-  font-weight: 400;
-  line-height: 1.4em;
-  text-transform: uppercase;
+  @include font(1.25rem, 1.4em);
 }
 
 p {
-  font-weight: 400;
-  line-height: 1.5em;
+  @include font(1rem, 1.5em);
+  margin-block: 0;
 }
 
 a {
   color: inherit;
   text-decoration: none;
+  @extend %transition;
+  &:hover {
+    color: $c-accent;
+  }
 }
 
 li {
   list-style: none;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
 }
