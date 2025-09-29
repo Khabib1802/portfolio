@@ -1,6 +1,19 @@
+.hero {
+  &__row {
+    @media (max-width: $bp-3) {
+      flex-direction: column;
+      align-items: end;
+    }
+  }
+}
+
 .hero-content {
   margin-block: 100px 160px;
   max-width: 740px;
+
+  @media (max-width: $bp-3) {
+    margin-block: 0 20px;
+  }
 }
 
 .hero-bio {
@@ -9,12 +22,22 @@
   justify-content: space-between;
   max-width: 280px;
 
+  @media (max-width: $bp-3) {
+    max-width: 220px;
+  }
+
   & p {
     padding-left: 60px;
     text-align: right;
 
-    @media (max-width: $bp-hero) {
+    @media (max-width: $bp-1) {
       padding-left: 0;
+    }
+  }
+
+  @media (max-width: $bp-1) {
+    img {
+      margin-bottom: 60px;
     }
   }
 }
@@ -32,7 +55,7 @@
   }
 
   &__label {
-    padding-left: 27px;
+    padding-left: 26px;
   }
 }
 
@@ -40,6 +63,10 @@
   display: flex;
   align-items: center;
   column-gap: 8px;
+
+  @media (max-width: $bp-3) {
+    display: none;
+  }
 }
 
 .side-column {
@@ -50,6 +77,14 @@
   padding-right: 22px;
   writing-mode: sideways-lr;
   color: #fff;
+
+  @media (max-width: $bp-1) {
+    padding-right: 44px;
+  }
+
+  @media (max-width: $bp-3) {
+    display: none;
+  }
 
   p {
     font-size: 12px;

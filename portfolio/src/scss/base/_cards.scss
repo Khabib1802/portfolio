@@ -1,12 +1,33 @@
+.cards {
+  flex-wrap: wrap;
+  @media (max-width: $bp-1) {
+    row-gap: 20px;
+  }
+  @media (max-width: $bp-2) {
+    justify-content: center;
+    margin-inline: 34px;
+  }
+  @media (max-width: $bp-3) {
+    margin-inline: 10px;
+  }
+}
+
 .card {
   flex: 1 0 calc(25% - $marg-block);
   display: flex;
   flex-direction: column;
-  // justify-content: space-between;
   row-gap: 12px;
   height: 500px;
   padding: 24px;
   border: 1px solid $c-dark;
+
+  @media (max-width: $bp-1) {
+    flex-basis: calc(50% - 20px);
+  }
+
+  @media (max-width: $bp-3) {
+    flex-basis: 100%;
+  }
 
   h3 {
     margin: 0;

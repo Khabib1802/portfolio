@@ -1,0 +1,11 @@
+.faq {
+  &__row {
+    display: block;
+  }
+
+  &__body {
+    @media (max-width: $bp-1) {
+      margin-bottom: 40px;
+    }
+  }
+}

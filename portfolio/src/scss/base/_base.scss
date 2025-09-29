@@ -52,8 +52,11 @@ a {
   color: inherit;
   text-decoration: none;
   @extend %transition;
-  &:hover {
-    color: $c-accent;
+
+  @media (hover: hover) {
+    &:hover {
+      color: $c-accent;
+    }
   }
 }
 
@@ -74,4 +77,10 @@ img {
 
 details > summary::-webkit-details-marker {
   display: none;
+}
+
+button {
+  cursor: pointer;
+  background: none;
+  border: none;
 }

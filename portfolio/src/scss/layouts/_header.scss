@@ -14,5 +14,9 @@
     font-family: $ff-heading;
     text-transform: uppercase;
     margin-block: 18px;
+
+    @media (max-width: 768px) {
+      display: none;
+    }
   }
 }

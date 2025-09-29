@@ -10,8 +10,18 @@
     display: flex;
     justify-content: space-between;
     column-gap: $gap-column;
-    @media (max-width: $bp-hero) {
+    @media (max-width: $bp-1) {
       column-gap: $gap-column-small;
+    }
+
+    &--3 {
+      @media (max-width: $bp-1) {
+        display: block;
+
+        img {
+          width: 100%;
+        }
+      }
     }
   }
 
@@ -24,12 +34,22 @@
       display: flex;
       flex-direction: column;
       row-gap: $marg-block;
+
+      @media (max-width: $bp-1) {
+        &:last-child img {
+          display: none;
+        }
+
+        &:last-child p {
+          margin-block: 40px 0;
+        }
+      }
     }
 
     &--centered {
       align-content: center;
 
-      @media (max-width: $bp-hero) {
+      @media (max-width: $bp-1) {
         display: none;
       }
 
@@ -45,6 +65,10 @@
 
     &:last-child {
       margin-bottom: 0;
+
+      @media (max-width: $bp-1) {
+        margin-bottom: 20px;
+      }
     }
   }
 }

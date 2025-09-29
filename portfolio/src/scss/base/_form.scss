@@ -13,12 +13,17 @@
     justify-content: center;
     column-gap: 8px;
     padding-block: 20px;
+
+    @media (max-width: $bp-3) {
+      flex-direction: column;
+      row-gap: 8px;
+    }
   }
   &__input-name,
   &__input-tel {
     max-width: 380px;
     width: 100%;
-    padding: 18px 12px;
+    padding: 19px 12px;
     font-family: $ff-heading;
     text-transform: uppercase;
     border-color: $c-dark;
@@ -27,5 +32,9 @@
   &__button {
     max-width: 200px;
     width: 100%;
+
+    @media (max-width: $bp-3) {
+      max-width: 100%;
+    }
   }
 }

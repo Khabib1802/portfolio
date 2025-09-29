@@ -25,9 +25,11 @@
   width: 100%;
   padding: 18px 0 17px;
 
-  &:hover {
-    background: none;
-    color: $c-accent;
+  @media (hover: hover) {
+    &:hover {
+      background: none;
+      color: $c-accent;
+    }
   }
 
   h3 {
