@@ -27,6 +27,18 @@
     font-family: $ff-heading;
     text-transform: uppercase;
     border-color: $c-dark;
+    outline: none;
+    @extend %transition;
+
+    @media (hover: hover) {
+      &:hover {
+        border-color: $c-accent;
+      }
+    }
+
+    @media (max-width: $bp-3) {
+      max-width: 100%;
+    }
   }
 
   &__button {

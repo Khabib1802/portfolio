@@ -1,6 +1,8 @@
 .faq {
   &__row {
-    display: block;
+    @media (max-width: $bp-1) {
+      display: block;
+    }
   }
 
   &__body {
