@@ -71,7 +71,7 @@
           </div>
         </div>
       </section>
-      <section class="section">
+      <section class="about section">
         <div class="container">
           <div class="section__row section__row--3">
             <div class="section__column section__column--row-3">
@@ -93,10 +93,10 @@
         </div>
       </section>
       <section class="section section--dark">
-        <div class="slider-container">
+        <div class="container">
           <div class="section__text">
             <h2>my portfolio</h2>
-            <p>Every shoot is a story. Here you’ll find portraits, love stories, family sessions, and more.</p>
+            <p>Every shoot is a story. Here you’ll find portraits,<br>love stories, family sessions, and more.</p>
           </div>
           <div class="slider">
             <img class="pad-slider-120-0" src="src/img/portfolio/1.webp" alt="" width="400" height="534">
@@ -114,7 +114,7 @@
           </div>
         </div>
       </section>
-      <!-- <section class="section">
+      <section class="section">
         <div class="container">
           <div class="section__text">
             <h2>Packages & Pricing</h2>
@@ -123,7 +123,7 @@
           <div class="section__row section__row--4">
             <div class="card">
               <h3>Mini</h3>
-              <ul>
+              <ul class="card__list">
                 <li>Up to 1 hour of shooting</li>
                 <li>1 outfit / 1 location</li>
                 <li>20 edited photos</li>
@@ -136,7 +136,7 @@
             </div>
             <div class="card">
               <h3>Classic</h3>
-              <ul>
+              <ul class="card__list">
                 <li>Up to 2 hours of shooting</li>
                 <li>2 outfits / 2 locations</li>
                 <li>40+ edited photos</li>
@@ -151,7 +151,7 @@
             </div>
             <div class="card">
               <h3>Story</h3>
-              <ul>
+              <ul class="card__list">
                 <li>Up to 4 hours of shooting</li>
                 <li>3–4 outfits and locations</li>
                 <li>80+ edited photos</li>
@@ -167,7 +167,7 @@
             </div>
             <div class="card">
               <h3>Wedding</h3>
-              <ul>
+              <ul class="card__list">
                 <li>Up to 8 hours of shooting</li>
                 <li>All key moments covered</li>
                 <li>250+ artistically edited photos</li>
@@ -184,74 +184,152 @@
           </div>
         </div>
       </section>
-      <section class="section section--dark">
+      <section class="faq section section--dark">
         <div class="container">
-          <div class="section__row">
-            <div class="section__column">
-              <h2>Frequently Asked Questions</h2>
-              <p>Everything You Wanted to Ask (and a Bit More)</p>
+          <div class="faq__row">
+            <div class="faq__body faq__column">
+              <h2 class="faq__title">Frequently Asked Questions</h2>
+              <p class="faq__text">Everything You Wanted to Ask (and a Bit More)</p>
             </div>
-            <div class="section__column">
-              <div class="accordion">
-                <details open name="faq">
-                  <summary>How do I book a shoot?</summary>
-                  <p>Super simple – just message me through any convenient platform (Instagram, Telegram, WhatsApp, or the contact form on this site). We’ll discuss your preferred date, city, and session type. Once confirmed, I’ll reserve the date for you and send over preparation tips.</p>
-                </details>
-                <details name="faq">
-                  <summary>Can I choose the location myself?</summary>
-                  <p>Absolutely! If there’s a special place you love or have in mind — I’m happy to shoot there. If you’re unsure, I can suggest beautiful spots with great lighting and atmosphere, tailored to your vision and mood.</p>
-                </details>
-                <details name="faq">
-                  <summary>How long does the shoot take?</summary>
-                  <p>That depends on the package you choose. On average, sessions last from 1 to 4 hours. We’ll plan the pace and type of shoot together — from relaxed city strolls and love stories to more dynamic or editorial sessions.</p>
-                </details>
-                <details name="faq">
-                  <summary>When will I receive the photos?</summary>
-                  <p>You’ll receive your edited photos within 7–14 days. For event and wedding sessions — up to 30 days. I deliver them in a stylish online gallery, where you can download them in full quality or easily share with friends and family.</p>
-                </details>
-                <details name="faq">
-                  <summary>Will you help me pose?</summary>
-                  <p>Definitely! I’ll guide you gently throughout the session — where to look, how to move, how to relax. The goal is to make you feel comfortable and natural. My approach is relaxed, and I’ll never force awkward poses. The result? Real, expressive, and beautiful photos.</p>
-                </details>
-                <details name="faq">
-                  <summary>What should I wear?</summary>
-                  <p>After booking, I’ll send you a style guide with suggestions for colors, textures, and combinations. The most important thing is that you feel confident in your outfit. I’m also happy to help you coordinate looks or plan something cohesive for couples or groups.</p>
-                </details>
-                <details name="faq">
-                  <summary>Do you retouch the photos?</summary>
-                  <p>Yes, all photos are color-corrected and lightly retouched. My editing style is clean and natural — no overdone filters or fake skin. Just you, at your best. Extra retouching is available upon request.</p>
-                </details>
-                <details name="faq">
-                  <summary>Can I get the raw files?</summary>
-                  <p>I don’t deliver RAW files. My work includes not only shooting, but also careful selection and editing to create a complete and polished result. You’ll receive only the best images, ready for printing, sharing, or publishing.</p>
-                </details>
+            <div class="faq__accordion faq__column accordion">
+              <div class="accordion__container">
+                <div class="accordion__item active">
+                  <button class="accordion__button button">
+                    <h3>How do I book a shoot?</h3>
+                    <span class="accordion__icon">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M19 11.25C19.4142 11.25 19.75 11.5858 19.75 12C19.75 12.4142 19.4142 12.75 19 12.75H5C4.58579 12.75 4.25 12.4142 4.25 12C4.25 11.5858 4.58579 11.25 5 11.25H19Z" fill="currentColor" />
+                      </svg>
+                    </span>
+                  </button>
+                  <div class="accordion__body">
+                    <p>Super simple – just message me through any convenient platform (Instagram, Telegram, WhatsApp, or the contact form on this site). We’ll discuss your preferred date, city, and session type. Once confirmed, I’ll reserve the date for you and send over preparation tips.</p>
+                  </div>
+                </div>
+                <div class="accordion__item">
+                  <button class="accordion__button button">
+                    <h3>Can I choose the location myself?</h3>
+                    <span class="accordion__icon">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M12 4.25C12.4142 4.25 12.75 4.58579 12.75 5V11.25H19C19.4142 11.25 19.75 11.5858 19.75 12C19.75 12.4142 19.4142 12.75 19 12.75H12.75V19C12.75 19.4142 12.4142 19.75 12 19.75C11.5858 19.75 11.25 19.4142 11.25 19V12.75H5C4.58579 12.75 4.25 12.4142 4.25 12C4.25 11.5858 4.58579 11.25 5 11.25H11.25V5C11.25 4.58579 11.5858 4.25 12 4.25Z" fill="currentColor" />
+                      </svg>
+                    </span>
+                  </button>
+                  <div class="accordion__body">
+                    <p>Absolutely! If there’s a special place you love or have in mind — I’m happy to shoot there. If you’re unsure, I can suggest beautiful spots with great lighting and atmosphere, tailored to your vision and mood.</p>
+                  </div>
+                </div>
+                <div class="accordion__item">
+                  <button class="accordion__button button">
+                    <h3>How long does the shoot take?</h3>
+                    <span class="accordion__icon">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M12 4.25C12.4142 4.25 12.75 4.58579 12.75 5V11.25H19C19.4142 11.25 19.75 11.5858 19.75 12C19.75 12.4142 19.4142 12.75 19 12.75H12.75V19C12.75 19.4142 12.4142 19.75 12 19.75C11.5858 19.75 11.25 19.4142 11.25 19V12.75H5C4.58579 12.75 4.25 12.4142 4.25 12C4.25 11.5858 4.58579 11.25 5 11.25H11.25V5C11.25 4.58579 11.5858 4.25 12 4.25Z" fill="currentColor" />
+                      </svg>
+                    </span>
+                  </button>
+                  <div class="accordion__body">
+                    <p>That depends on the package you choose. On average, sessions last from 1 to 4 hours. We’ll plan the pace and type of shoot together — from relaxed city strolls and love stories to more dynamic or editorial sessions.</p>
+                  </div>
+                </div>
+                <div class="accordion__item">
+                  <button class="accordion__button button">
+                    <h3>When will I receive the photos?</h3>
+                    <span class="accordion__icon">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M12 4.25C12.4142 4.25 12.75 4.58579 12.75 5V11.25H19C19.4142 11.25 19.75 11.5858 19.75 12C19.75 12.4142 19.4142 12.75 19 12.75H12.75V19C12.75 19.4142 12.4142 19.75 12 19.75C11.5858 19.75 11.25 19.4142 11.25 19V12.75H5C4.58579 12.75 4.25 12.4142 4.25 12C4.25 11.5858 4.58579 11.25 5 11.25H11.25V5C11.25 4.58579 11.5858 4.25 12 4.25Z" fill="currentColor" />
+                      </svg>
+                    </span>
+                  </button>
+                  <div class="accordion__body">
+                    <p>You’ll receive your edited photos within 7–14 days. For event and wedding sessions — up to 30 days. I deliver them in a stylish online gallery, where you can download them in full quality or easily share with friends and family.</p>
+                  </div>
+                </div>
+                <div class="accordion__item">
+                  <button class="accordion__button button">
+                    <h3>Will you help me pose?</h3>
+                    <span class="accordion__icon">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M12 4.25C12.4142 4.25 12.75 4.58579 12.75 5V11.25H19C19.4142 11.25 19.75 11.5858 19.75 12C19.75 12.4142 19.4142 12.75 19 12.75H12.75V19C12.75 19.4142 12.4142 19.75 12 19.75C11.5858 19.75 11.25 19.4142 11.25 19V12.75H5C4.58579 12.75 4.25 12.4142 4.25 12C4.25 11.5858 4.58579 11.25 5 11.25H11.25V5C11.25 4.58579 11.5858 4.25 12 4.25Z" fill="currentColor" />
+                      </svg>
+                    </span>
+                  </button>
+                  <div class="accordion__body">
+                    <p>Definitely! I’ll guide you gently throughout the session — where to look, how to move, how to relax. The goal is to make you feel comfortable and natural. My approach is relaxed, and I’ll never force awkward poses. The result? Real, expressive, and beautiful photos.</p>
+                  </div>
+                </div>
+                <div class="accordion__item">
+                  <button class="accordion__button button">
+                    <h3>What should I wear?</h3>
+                    <span class="accordion__icon">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M12 4.25C12.4142 4.25 12.75 4.58579 12.75 5V11.25H19C19.4142 11.25 19.75 11.5858 19.75 12C19.75 12.4142 19.4142 12.75 19 12.75H12.75V19C12.75 19.4142 12.4142 19.75 12 19.75C11.5858 19.75 11.25 19.4142 11.25 19V12.75H5C4.58579 12.75 4.25 12.4142 4.25 12C4.25 11.5858 4.58579 11.25 5 11.25H11.25V5C11.25 4.58579 11.5858 4.25 12 4.25Z" fill="currentColor" />
+                      </svg>
+                    </span>
+                  </button>
+                  <div class="accordion__body">
+                    <p>After booking, I’ll send you a style guide with suggestions for colors, textures, and combinations. The most important thing is that you feel confident in your outfit. I’m also happy to help you coordinate looks or plan something cohesive for couples or groups.</p>
+                  </div>
+                </div>
+                <div class="accordion__item">
+                  <button class="accordion__button button">
+                    <h3>Do you retouch the photos?</h3>
+                    <span class="accordion__icon">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M12 4.25C12.4142 4.25 12.75 4.58579 12.75 5V11.25H19C19.4142 11.25 19.75 11.5858 19.75 12C19.75 12.4142 19.4142 12.75 19 12.75H12.75V19C12.75 19.4142 12.4142 19.75 12 19.75C11.5858 19.75 11.25 19.4142 11.25 19V12.75H5C4.58579 12.75 4.25 12.4142 4.25 12C4.25 11.5858 4.58579 11.25 5 11.25H11.25V5C11.25 4.58579 11.5858 4.25 12 4.25Z" fill="currentColor" />
+                      </svg>
+                    </span>
+                  </button>
+                  <div class="accordion__body">
+                    <p>Yes, all photos are color-corrected and lightly retouched. My editing style is clean and natural — no overdone filters or fake skin. Just you, at your best. Extra retouching is available upon request.</p>
+                  </div>
+                </div>
+                <div class="accordion__item">
+                  <button class="accordion__button button">
+                    <h3>Can I get the raw files?</h3>
+                    <span class="accordion__icon">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M12 4.25C12.4142 4.25 12.75 4.58579 12.75 5V11.25H19C19.4142 11.25 19.75 11.5858 19.75 12C19.75 12.4142 19.4142 12.75 19 12.75H12.75V19C12.75 19.4142 12.4142 19.75 12 19.75C11.5858 19.75 11.25 19.4142 11.25 19V12.75H5C4.58579 12.75 4.25 12.4142 4.25 12C4.25 11.5858 4.58579 11.25 5 11.25H11.25V5C11.25 4.58579 11.5858 4.25 12 4.25Z" fill="currentColor" />
+                      </svg>
+                    </span>
+                  </button>
+                  <div class="accordion__body">
+                    <p>I don’t deliver RAW files. My work includes not only shooting, but also careful selection and editing to create a complete and polished result. You’ll receive only the best images, ready for printing, sharing, or publishing.</p>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
         </div>
       </section>
-      <form action="#!">
-        <fieldset>
-          <legend>Like my portfolio? Sign up for a shoot!</legend>
-          <input type="text" placeholder="your name">
-          <input type="tel" placeholder="+1">
-          <button class="button">book now</button>
-        </fieldset>
-      </form> -->
     </main>
-    <!-- <footer class="footer section--dark">
+    <footer class="footer">
       <div class="container">
-        <div class="footer-links">
-          <ul>
-            <li><a href="##">instagram</a></li>
-            <li><a href="##">telegram</a></li>
-            <li><a href="##">whatsapp</a></li>
-            <li><a href="##">Europe</a></li>
-            <li><a href="tel:+12349843572">+1 234 9843572</a></li>
-          </ul>
+        <form class="form" action="#!">
+          <fieldset class="form__fieldset">
+            <legend class="form__title">Like my portfolio? Sign up for a shoot!</legend>
+            <div class="form__registration">
+              <input class="form__input-name" name="name" type="text" placeholder="your name">
+              <input class="form__input-tel" name="tel" type="tel" value="+1">
+              <button class="form__button button">book now</button>
+            </div>
+          </fieldset>
+        </form>
+      </div>
+      <div class="footer__bottom section--dark">
+        <div class="container">
+          <div class="footer__contacts">
+            <ul class="footer__contacts-list">
+              <li><a href="##">instagram</a></li>
+              <li><a href="##">telegram</a></li>
+              <li><a href="##">whatsapp</a></li>
+              <li><a href="##">Europe</a></li>
+              <li><a href="tel:+12349843572">+1 234 9843572</a></li>
+            </ul>
+          </div>
         </div>
       </div>
-    </footer> -->
+    </footer>
   </div>
 </body>
 

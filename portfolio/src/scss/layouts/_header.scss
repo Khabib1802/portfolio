@@ -11,6 +11,8 @@
   &__nav-list {
     display: flex;
     gap: $gap-column;
+    font-family: $ff-heading;
     text-transform: uppercase;
+    margin-block: 18px;
   }
 }

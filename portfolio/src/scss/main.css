@@ -15,7 +15,6 @@ Use a better box model (opinionated).
 html {
   /* Improve consistency of default fonts in all browsers. (https://github.com/sindresorhus/modern-normalize/issues/3) */
   font-family: system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
-  line-height: 1.15; /* 1. Correct the line height in all browsers. */
   -webkit-text-size-adjust: 100%; /* 2. Prevent adjustments of font size after orientation changes in iOS. */
   tab-size: 4; /* 3. Use a more readable tab size (opinionated). */
 }
@@ -213,9 +212,14 @@ body {
   font-size: 1rem;
 }
 
+.main {
+  overflow: hidden;
+}
+
 h1,
 h2,
-h3 {
+h3,
+legend {
   font-family: Oswald;
   text-transform: uppercase;
 }
@@ -240,10 +244,18 @@ h2 {
   font-weight: 400;
 }
 
-h3 {
+h3,
+legend {
+  margin-block: 0;
   font-size: 1.25rem;
   line-height: 1.4em;
   font-weight: 400;
+}
+
+fieldset {
+  border: none;
+  padding: 0;
+  margin: 0;
 }
 
 p {
@@ -261,6 +273,11 @@ a:hover {
   color: #ff3c3c;
 }
 
+ul {
+  margin: 0;
+  padding: 0;
+}
+
 li {
   list-style: none;
 }
@@ -271,8 +288,13 @@ img {
   object-fit: contain;
 }
 
+details > summary::-webkit-details-marker {
+  display: none;
+}
+
 .button {
-  padding: 18px 103px;
+  padding: 20px;
+  font-family: Oswald;
   font-size: inherit;
   text-transform: uppercase;
   color: #ffffff;
@@ -285,6 +307,112 @@ img {
     color: #222222;
     background-color: #ff3c3c;
   }
+}
+
+.card {
+  flex: 1 0 calc(25% - 40px);
+  display: flex;
+  flex-direction: column;
+  row-gap: 12px;
+  height: 500px;
+  padding: 24px;
+  border: 1px solid #222222;
+}
+.card h3 {
+  margin: 0;
+}
+.card__list li {
+  position: relative;
+  margin-bottom: 8px;
+  padding-left: 12px;
+}
+.card__list li::before {
+  content: "";
+  position: absolute;
+  top: 6px;
+  left: 0;
+  display: block;
+  width: 6px;
+  aspect-ratio: 1;
+  background-color: #222222;
+}
+.card__list li:last-child {
+  margin-bottom: 0;
+}
+.card__price {
+  font-family: Oswald;
+  flex: 1 0 auto;
+}
+.card__note {
+  font-style: oblique;
+  line-height: 1.25em;
+}
+
+.faq__row {
+  display: flex;
+  justify-content: space-between;
+  column-gap: 40px;
+}
+
+.faq__column {
+  flex: 50%;
+}
+
+.accordion__item {
+  border-bottom: 1px solid #ffffff;
+}
+
+.accordion__button {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 18px 0 17px;
+}
+.accordion__button:hover {
+  background: none;
+  color: #ff3c3c;
+}
+.accordion__button h3 {
+  margin-bottom: 0;
+}
+
+.accordion__body {
+  max-height: 0;
+  overflow: hidden;
+}
+
+.accordion__body p {
+  margin-block: 0 20px;
+}
+
+.accordion__item.active .accordion__body {
+  max-height: 200px;
+}
+
+.form {
+  padding-top: 40px;
+}
+.form__title {
+  text-align: center;
+}
+.form__registration {
+  display: flex;
+  justify-content: center;
+  column-gap: 8px;
+  padding-block: 20px;
+}
+.form__input-name, .form__input-tel {
+  max-width: 380px;
+  width: 100%;
+  padding: 18px 12px;
+  font-family: Oswald;
+  text-transform: uppercase;
+  border-color: #222222;
+}
+.form__button {
+  max-width: 200px;
+  width: 100%;
 }
 
 .container {
@@ -310,6 +438,9 @@ img {
     column-gap: 20px;
   }
 }
+.section__column--row-2 {
+  flex: 1 0 calc(50% - 40px);
+}
 .section__column--row-3 {
   flex: 1;
   display: flex;
@@ -324,8 +455,15 @@ img {
     display: none;
   }
 }
+.section__column--centered img {
+  aspect-ratio: 1;
+  object-fit: cover;
+}
 .section__text {
   margin-bottom: 40px;
+}
+.section__text:last-child {
+  margin-bottom: 0;
 }
 
 .header__row {
@@ -336,6 +474,19 @@ img {
 .header__nav-list {
   display: flex;
   gap: 40px;
+  font-family: Oswald;
+  text-transform: uppercase;
+  margin-block: 18px;
+}
+
+.footer__bottom {
+  padding-block: 38px;
+}
+.footer__contacts-list {
+  display: flex;
+  justify-content: center;
+  column-gap: 40px;
+  font-family: Oswald;
   text-transform: uppercase;
 }
 
@@ -369,6 +520,7 @@ img {
   line-height: 1.125em;
   font-weight: 300;
   font-family: Oswald, sans-serif;
+  margin-bottom: 8px;
 }
 .statistics__label {
   padding-left: 27px;
@@ -385,7 +537,14 @@ img {
   justify-content: space-between;
   align-items: center;
   column-gap: 12px;
+  padding-right: 22px;
   writing-mode: sideways-lr;
+  color: #fff;
+}
+.side-column p {
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 16px;
 }
 .side-column__line {
   position: relative;
@@ -410,9 +569,7 @@ img {
   display: flex;
   justify-content: center;
   column-gap: 20px;
-  overflow: hidden;
 }
-
 .pad-slider-0-120 {
   padding-block: 0 120px;
 }
@@ -431,6 +588,13 @@ img {
 
 .pad-slider-217-217 {
   padding-block: 217px 217px;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.about img {
+  aspect-ratio: 1;
+  object-fit: cover;
 }
 
 /*# sourceMappingURL=main.css.map */

@@ -1,0 +1,52 @@
+.faq {
+}
+
+.faq__row {
+  display: flex;
+  justify-content: space-between;
+  column-gap: $gap-column;
+}
+
+.faq__column {
+  flex: 50%;
+}
+
+.faq__title {
+}
+
+.accordion__item {
+  border-bottom: 1px solid $c-light;
+}
+
+.accordion__button {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 18px 0 17px;
+
+  &:hover {
+    background: none;
+    color: $c-accent;
+  }
+
+  h3 {
+    margin-bottom: 0;
+  }
+}
+
+.accordion__icon {
+}
+
+.accordion__body {
+  max-height: 0;
+  overflow: hidden;
+}
+
+.accordion__body p {
+  margin-block: 0 20px;
+}
+
+.accordion__item.active .accordion__body {
+  max-height: 200px;
+}

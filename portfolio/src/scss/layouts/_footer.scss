@@ -1,0 +1,16 @@
+.footer {
+  &__bottom {
+    padding-block: 38px;
+  }
+
+  &__contacts {
+  }
+
+  &__contacts-list {
+    display: flex;
+    justify-content: center;
+    column-gap: $gap-column;
+    font-family: $ff-heading;
+    text-transform: uppercase;
+  }
+}

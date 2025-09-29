@@ -3,9 +3,14 @@ body {
   font-size: 1rem;
 }
 
+.main {
+  overflow: hidden;
+}
+
 h1,
 h2,
-h3 {
+h3,
+legend {
   font-family: $ff-heading;
   text-transform: uppercase;
 }
@@ -26,8 +31,16 @@ h2 {
   @include font(2rem, 1.25em);
 }
 
-h3 {
+h3,
+legend {
+  margin-block: 0;
   @include font(1.25rem, 1.4em);
+}
+
+fieldset {
+  border: none;
+  padding: 0;
+  margin: 0;
 }
 
 p {
@@ -44,6 +57,11 @@ a {
   }
 }
 
+ul {
+  margin: 0;
+  padding: 0;
+}
+
 li {
   list-style: none;
 }
@@ -52,4 +70,8 @@ img {
   max-width: 100%;
   height: auto;
   object-fit: contain;
+}
+
+details > summary::-webkit-details-marker {
+  display: none;
 }
