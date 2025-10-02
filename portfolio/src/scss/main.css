@@ -175,7 +175,7 @@ summary {
   display: list-item;
 }
 
-.form__input-name, .form__input-tel, .card, .button, a {
+.burger::after, .burger::before, .nav, .form__input-name, .form__input-tel, .card, .button, a {
   transition: all 0.3s;
 }
 
@@ -495,40 +495,6 @@ button {
   }
 }
 
-.burger {
-  display: none;
-  position: relative;
-  z-index: 3;
-  width: 20px;
-  height: 10px;
-  margin-block: 25px;
-  padding: 0;
-}
-@media (max-width: 768px) {
-  .burger {
-    display: block;
-  }
-}
-.burger::before {
-  content: "";
-  position: absolute;
-  right: 0;
-  top: 0;
-  display: block;
-  width: 12px;
-  height: 2px;
-  background-color: #ffffff;
-}
-.burger::after {
-  content: "";
-  position: absolute;
-  bottom: 0;
-  display: block;
-  width: 20px;
-  height: 2px;
-  background-color: #ffffff;
-}
-
 .container {
   max-width: 1440px;
   margin-inline: auto;
@@ -606,7 +572,28 @@ button {
   justify-content: space-between;
   align-items: center;
 }
-.header__nav-list {
+.header__logo {
+  position: relative;
+  z-index: 3;
+}
+@media (max-width: 768px) {
+  .nav {
+    position: fixed;
+    top: 0;
+    inset-inline: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-block: 280px 220px;
+    background-color: #222222;
+    transform: translateX(100%);
+    z-index: 1;
+  }
+  .nav.active {
+    transform: translateX(0);
+  }
+}
+.nav__list {
   display: flex;
   gap: 40px;
   font-family: Oswald;
@@ -614,9 +601,57 @@ button {
   margin-block: 18px;
 }
 @media (max-width: 768px) {
-  .header__nav-list {
-    display: none;
+  .nav__list {
+    flex-direction: column;
+    align-items: center;
+    gap: 36px;
   }
+}
+
+.burger {
+  display: none;
+  position: relative;
+  z-index: 3;
+  width: 20px;
+  height: 10px;
+  margin-block: 25px;
+  padding: 0;
+}
+@media (max-width: 768px) {
+  .burger {
+    display: block;
+  }
+}
+.burger::before {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 0;
+  display: block;
+  width: 12px;
+  height: 2px;
+  background-color: #ffffff;
+}
+.burger.active::before {
+  transform: translateY(4px) rotate(45deg);
+  width: 20px;
+}
+.burger::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  display: block;
+  width: 20px;
+  height: 2px;
+  background-color: #ffffff;
+}
+.burger.active::after {
+  transform: translateY(-4px) rotate(-45deg);
+  width: 20px;
+}
+
+.lock {
+  overflow: hidden;
 }
 
 .footer__bottom {

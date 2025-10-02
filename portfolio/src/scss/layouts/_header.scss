@@ -1,3 +1,4 @@
+// Header
 .header {
   &__row {
     display: flex;
@@ -5,10 +6,37 @@
     align-items: center;
   }
 
-  &__nav {
+  &__logo {
+    position: relative;
+    z-index: 3;
   }
 
-  &__nav-list {
+  &__nav {
+  }
+}
+
+// Navigation
+
+.nav {
+  @extend %transition;
+  @media (max-width: 768px) {
+    position: fixed;
+    top: 0;
+    inset-inline: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-block: 280px 220px;
+    background-color: $c-dark;
+    transform: translateX(100%);
+    z-index: 1;
+
+    &.active {
+      transform: translateX(0);
+    }
+  }
+
+  &__list {
     display: flex;
     gap: $gap-column;
     font-family: $ff-heading;
@@ -16,7 +44,62 @@
     margin-block: 18px;
 
     @media (max-width: 768px) {
-      display: none;
+      flex-direction: column;
+      align-items: center;
+      gap: 36px;
     }
   }
+}
+
+// Burger
+
+.burger {
+  display: none;
+  position: relative;
+  z-index: 3;
+  width: 20px;
+  height: 10px;
+  margin-block: 25px;
+  padding: 0;
+
+  @media (max-width: 768px) {
+    display: block;
+  }
+
+  &::before {
+    content: "";
+    position: absolute;
+    right: 0;
+    top: 0;
+    display: block;
+    width: 12px;
+    height: 2px;
+    background-color: $c-light;
+    @extend %transition;
+  }
+
+  &.active::before {
+    transform: translateY(4px) rotate(45deg);
+    width: 20px;
+  }
+
+  &::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    display: block;
+    width: 20px;
+    height: 2px;
+    background-color: $c-light;
+    @extend %transition;
+  }
+
+  &.active::after {
+    transform: translateY(-4px) rotate(-45deg);
+    width: 20px;
+  }
+}
+
+.lock {
+  overflow: hidden;
 }
