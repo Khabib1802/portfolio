@@ -1,0 +1,91 @@
+.portfolio {
+  &__content {
+  }
+
+  &__title {
+  }
+
+  &__text {
+    max-width: 360px;
+    margin-bottom: 40px;
+  }
+
+  &__slider {
+  }
+}
+
+.slider {
+  position: relative;
+
+  &__viewport {
+    overflow: hidden;
+    width: 100%;
+  }
+
+  &__track {
+    display: flex;
+    column-gap: 20px;
+    padding-inline: 20px;
+    will-change: transform;
+
+    &::after {
+      content: "";
+      flex: 0 0 1px;
+    }
+  }
+
+  &__item {
+    object-fit: cover;
+
+    &--pad-block-120-0 {
+      padding-block: 120px 0;
+    }
+
+    &--pad-block-217-217 {
+      padding-block: 217px 217px;
+      aspect-ratio: 1;
+    }
+
+    &--pad-block-120-160 {
+      padding-block: 120px 160px;
+    }
+
+    &--pad-block-0-120 {
+      padding-block: 0 120px;
+    }
+
+    &--pad-block-0-280 {
+      padding-block: 0 280px;
+    }
+  }
+
+  &__scroll-area {
+    position: absolute;
+    top: 0;
+    height: 100%;
+    width: 30%;
+    z-index: 10;
+    cursor: pointer;
+
+    &--left {
+      left: 0;
+    }
+
+    &--right {
+      right: 0;
+    }
+  }
+
+  @media (pointer: coarse) {
+    &__viewport {
+      overflow: auto;
+      &::-webkit-scrollbar {
+        display: none;
+      }
+    }
+
+    &__scroll-area {
+      display: none;
+    }
+  }
+}
