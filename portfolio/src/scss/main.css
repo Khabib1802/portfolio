@@ -693,7 +693,7 @@ button {
   .nav {
     position: fixed;
     top: 60px;
-    height: 100%;
+    height: calc(100% - 60px);
     inset-inline: 0;
     display: flex;
     flex-direction: column;
