@@ -14,40 +14,92 @@
 .faq__title {
 }
 
-.accordion__item {
-  border-bottom: 1px solid $c-light;
-}
+.accordion {
+  &__item {
+    border-bottom: 1px solid $c-light;
+  }
 
-.accordion__button {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  width: 100%;
-  padding: 18px 0 17px;
+  &__button {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 18px 0 17px;
 
-  @media (hover: hover) {
-    &:hover {
-      background: none;
-      color: $c-accent;
+    @media (hover: hover) {
+      &:hover {
+        background: none;
+        color: $c-accent;
+      }
+    }
+
+    &__title {
+      margin-block: 0;
+      @include font(1.25rem, 1.4em);
     }
   }
 
-  .accordion__title {
-    margin-block: 0;
-    @include font(1.25rem, 1.4em);
+  &__icon {
+    position: relative;
+    width: 24px;
+    height: 24px;
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translateY(-50%) translateX(-50%);
+      display: block;
+      width: 2px;
+      height: 16px;
+      background-color: $c-light;
+      border-radius: 50px;
+
+      transition:
+        background-color 0.3s,
+        height 0.3s;
+
+      @media (hover: hover) {
+        .accordion__button:hover & {
+          background-color: $c-accent;
+        }
+      }
+    }
+
+    &::after {
+      content: "";
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translateX(-50%) translateY(-50%);
+      display: block;
+      width: 16px;
+      height: 2px;
+      background-color: $c-light;
+      border-radius: 50px;
+      transition: background-color 0.3s;
+
+      @media (hover: hover) {
+        .accordion__button:hover & {
+          background-color: $c-accent;
+        }
+      }
+    }
   }
-}
 
-.accordion__icon {
-}
+  &__item.active .accordion__icon::before {
+    height: 0;
+  }
 
-.accordion__body {
-  max-height: 0;
-  overflow: hidden;
-}
-
-.accordion__body p {
-  margin-block: 0 20px;
+  &__body {
+    max-height: 0;
+    overflow: hidden;
+    transition: all 0.5s;
+    p {
+      margin-block: 0 20px;
+    }
+  }
 }
 
 .accordion__item.active .accordion__body {
